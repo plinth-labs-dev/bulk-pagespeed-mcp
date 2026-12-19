@@ -1,0 +1,42 @@
+{
+  "name": "bulk-pagespeed-mcp",
+  "version": "0.1.0",
+  "description": "MCP server and agent skill for bulk PageSpeed Insights and Core Web Vitals checks (Lighthouse + CrUX) on many URLs or a sitemap, via Apify.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "pagespeed",
+    "pagespeed-insights",
+    "core-web-vitals",
+    "lighthouse",
+    "crux",
+    "seo",
+    "web-performance",
+    "agent-skill",
+    "apify"
+  ],
+  "author": "Plinth Labs",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "type": "module",
+  "bin": {
+    "bulk-pagespeed-mcp": "src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "src",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ]
+}
