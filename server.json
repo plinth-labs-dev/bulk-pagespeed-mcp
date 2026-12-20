@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.plinth-labs-dev/bulk-pagespeed-mcp",
+  "title": "Bulk PageSpeed & Core Web Vitals",
+  "description": "Check PageSpeed scores and Core Web Vitals (Lighthouse + CrUX) for many URLs or a sitemap.",
+  "repository": { "url": "https://github.com/plinth-labs-dev/bulk-pagespeed-mcp", "source": "github" },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "bulk-pagespeed-mcp",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        { "name": "APIFY_TOKEN", "description": "Apify API token; audits are billed per URL to this account", "isRequired": true, "isSecret": true },
+        { "name": "GOOGLE_API_KEY", "description": "Google API key with PageSpeed Insights and Chrome UX Report APIs enabled", "isRequired": true, "isSecret": true }
+      ]
+    }
+  ]
+}

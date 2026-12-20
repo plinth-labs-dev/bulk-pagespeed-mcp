@@ -38,5 +38,11 @@
     "skills",
     "README.md",
     "LICENSE"
-  ]
+  ],
+  "mcpName": "io.github.plinth-labs-dev/bulk-pagespeed-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/plinth-labs-dev/bulk-pagespeed-mcp.git"
+  },
+  "homepage": "https://github.com/plinth-labs-dev/bulk-pagespeed-mcp#readme"
 }
