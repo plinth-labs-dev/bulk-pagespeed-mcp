@@ -1,6 +1,7 @@
 # Bulk PageSpeed Insights & Core Web Vitals Checker: MCP server and agent skill
 
 [![Glama MCP server](https://img.shields.io/badge/Glama-MCP%20server-6D5DFC)](https://glama.ai/mcp/servers/plinth-labs-dev/bulk-pagespeed-mcp)
+[![npm](https://img.shields.io/npm/v/bulk-pagespeed-mcp)](https://www.npmjs.com/package/bulk-pagespeed-mcp)
 
 Check **PageSpeed scores and Core Web Vitals for hundreds of URLs, or a whole sitemap, in one call**, instead of pasting pages into PageSpeed Insights one at a time. Each URL gets:
 
@@ -24,12 +25,13 @@ Both are read from environment variables only. Don't paste them into chat.
 
 ## MCP server
 
-```bash
-git clone https://github.com/plinth-labs-dev/bulk-pagespeed-mcp.git
-cd bulk-pagespeed-mcp && npm install
-```
+Nothing to clone: it runs from npm with `npx`.
 
-Or run it straight from GitHub with `npx -y github:plinth-labs-dev/bulk-pagespeed-mcp` as the command.
+Claude Code:
+
+```bash
+claude mcp add bulk-pagespeed -e APIFY_TOKEN=... -e GOOGLE_API_KEY=... -- npx -y bulk-pagespeed-mcp
+```
 
 Claude Desktop / Cursor (`mcpServers` config):
 
@@ -37,18 +39,12 @@ Claude Desktop / Cursor (`mcpServers` config):
 {
   "mcpServers": {
     "bulk-pagespeed": {
-      "command": "node",
-      "args": ["/path/to/bulk-pagespeed-mcp/src/index.js"],
+      "command": "npx",
+      "args": ["-y", "bulk-pagespeed-mcp"],
       "env": { "APIFY_TOKEN": "your-apify-token", "GOOGLE_API_KEY": "your-google-key" }
     }
   }
 }
-```
-
-Claude Code:
-
-```bash
-claude mcp add bulk-pagespeed -e APIFY_TOKEN=... -e GOOGLE_API_KEY=... -- node /path/to/bulk-pagespeed-mcp/src/index.js
 ```
 
 Then ask: *"Check Core Web Vitals for every page in https://example.com/sitemap.xml, mobile and desktop, max $2."*
