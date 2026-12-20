@@ -32,4 +32,4 @@ curl -s -X POST "https://api.apify.com/v2/acts/plinth-labs~core-web-vitals-pages
 ## Reading the rows
 - `status`: `OK`, `PARTIAL` (lab or field part failed, see `errors`), `ERROR` (not charged), `SAMPLE` (no Google key).
 - Core Web Vitals pass when p75 LCP ≤ 2500 ms, INP ≤ 200 ms and CLS ≤ 0.1.
-- Lab scores move a few points between runs. Judge with field data; treat score changes under 5 points as noise.
+- Lab scores move a few points between runs. Judge with field data; treat score changes under 10 points as noise.
