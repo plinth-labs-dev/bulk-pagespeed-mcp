@@ -1,5 +1,7 @@
 # Bulk PageSpeed Insights & Core Web Vitals Checker: MCP server and agent skill
 
+<img src="https://raw.githubusercontent.com/plinth-labs-dev/bulk-pagespeed-mcp/main/assets/icon.png" alt="" width="96" height="96" align="right">
+
 [![Glama MCP server](https://img.shields.io/badge/Glama-MCP%20server-6D5DFC)](https://glama.ai/mcp/servers/plinth-labs-dev/bulk-pagespeed-mcp)
 [![npm](https://img.shields.io/npm/v/bulk-pagespeed-mcp)](https://www.npmjs.com/package/bulk-pagespeed-mcp)
 

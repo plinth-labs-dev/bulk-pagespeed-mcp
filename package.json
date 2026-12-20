@@ -1,6 +1,6 @@
 {
   "name": "bulk-pagespeed-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server and agent skill for bulk PageSpeed Insights and Core Web Vitals checks (Lighthouse + CrUX) on many URLs or a sitemap, via Apify.",
   "main": "src/index.js",
   "scripts": {
