@@ -1,5 +1,7 @@
 # Bulk PageSpeed Insights & Core Web Vitals Checker: MCP server and agent skill
 
+[![Glama MCP server](https://img.shields.io/badge/Glama-MCP%20server-6D5DFC)](https://glama.ai/mcp/servers/plinth-labs-dev/bulk-pagespeed-mcp)
+
 Check **PageSpeed scores and Core Web Vitals for hundreds of URLs, or a whole sitemap, in one call**, instead of pasting pages into PageSpeed Insights one at a time. Each URL gets:
 
 - the Lighthouse performance score (plus accessibility, best-practices and SEO if you ask),
@@ -26,6 +28,8 @@ Both are read from environment variables only. Don't paste them into chat.
 git clone https://github.com/plinth-labs-dev/bulk-pagespeed-mcp.git
 cd bulk-pagespeed-mcp && npm install
 ```
+
+Or run it straight from GitHub with `npx -y github:plinth-labs-dev/bulk-pagespeed-mcp` as the command.
 
 Claude Desktop / Cursor (`mcpServers` config):
 
